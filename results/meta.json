@@ -1,0 +1,20 @@
+{
+  "base_config": {
+    "population_size": 120,
+    "max_generations": 800,
+    "crossover_rate": 0.9,
+    "mutation_rate": 0.03,
+    "elitism": 5,
+    "selection": "tournament",
+    "tournament_size": 5,
+    "crossover_type": "auto"
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "nearest_neighbor_km": 90937.87382158515,
+  "random_km": 347552.25336303026,
+  "target_km": 90938
+}
